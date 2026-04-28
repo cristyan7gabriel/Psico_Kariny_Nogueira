@@ -8,26 +8,26 @@ export default {
     extend: {
       colors: {
         sage: {
-          light: '#E6EBE6',
-          DEFAULT: '#5B7070',
-          dark: '#3D4D4D',
+          light: '#D3A395',
+          DEFAULT: '#B87A65',
+          dark: '#8E5A47',
         },
         terracotta: {
-          light: '#F5E6E1',
-          DEFAULT: '#C98E7B',
-          dark: '#A66E5B',
+          light: '#E6D4CB',
+          DEFAULT: '#A66E5B',
+          dark: '#7D5141',
         },
         beige: {
-          light: '#FCFBF7',
-          DEFAULT: '#F4EFE6',
-          dark: '#E8E1D5',
+          light: '#FAF7F2',
+          DEFAULT: '#F3EBE1',
+          dark: '#E6D8C8',
         },
-        graphite: '#2D2926',
-        charcoal: '#2D2B2A', // Keep for compatibility or replace if used elsewhere
+        graphite: '#3A2E2A',
+        charcoal: '#2D2320',
       },
       fontFamily: {
         sans: ['Inter', 'sans-serif'],
-        serif: ['Lora', 'serif'],
+        serif: ['Cormorant Garamond', 'serif'],
       },
       animation: {
         'float': 'float 6s ease-in-out infinite',

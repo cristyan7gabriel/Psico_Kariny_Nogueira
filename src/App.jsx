@@ -1,5 +1,5 @@
 import React, { useEffect } from 'react';
-import { ArrowRight, Leaf, Heart, Palette, Brain, Clock, MapPin, Phone, Instagram, ChevronDown, Star, Users, Award, CalendarCheck, MessageCircle, Smile, Activity, Brush } from 'lucide-react';
+import { ArrowRight, Leaf, Heart, Palette, Brain, Clock, MapPin, Phone, Instagram, ChevronDown, Star, Users, CalendarCheck, MessageCircle, Smile, Activity, Brush } from 'lucide-react';
 import './index.css';
 
 /* ════════════════════════════════════════════
@@ -78,7 +78,7 @@ function Navbar({ onOpenModal }) {
   const navLinks = [
     { label: 'Início', href: '#home' },
     { label: 'Sobre', href: '#sobre' },
-    { label: 'Serviços', href: '#servicos' },
+    { label: 'Especialidades', href: '#servicos' },
     { label: 'O Percurso', href: '#metodo' },
     { label: 'Contato', href: '#contato' },
   ];
@@ -89,9 +89,8 @@ function Navbar({ onOpenModal }) {
         <div className="max-w-7xl mx-auto px-6 md:px-12 flex items-center justify-between">
           {/* Logo */}
           <a href="#home" className="flex items-center gap-2 group">
-            <Palette className={`w-5 h-5 transition-colors duration-300 ${scrolled ? 'text-sage' : 'text-sage'}`} strokeWidth={1.5} />
             <span className={`font-serif text-xl md:text-2xl font-semibold tracking-wide transition-colors duration-300 ${scrolled ? 'text-graphite' : 'text-graphite'}`}>
-              Gislainy Pamplona
+              Kariny Nogueira
             </span>
           </a>
 
@@ -151,8 +150,6 @@ function Navbar({ onOpenModal }) {
           </div>
         </div>
       </nav>
-
-      {/* Modal de Pré-Agendamento */}
     </>
   );
 }
@@ -163,7 +160,6 @@ function Navbar({ onOpenModal }) {
 function HeroSection({ onOpenModal }) {
   return (
     <section id="home" className="relative min-h-screen flex items-center bg-beige-light overflow-hidden pt-20">
-      {/* Background decorative elements */}
       <OrganicBlob className="absolute -right-32 -top-32 w-[500px] h-[500px] text-sage/[0.04] hidden md:block" />
       <OrganicBlob className="absolute -left-40 bottom-0 w-[400px] h-[400px] text-terracotta/[0.06] hidden md:block" />
       <LeafDecor className="absolute right-16 top-32 w-24 h-24 text-sage hidden lg:block animate-float" />
@@ -174,19 +170,17 @@ function HeroSection({ onOpenModal }) {
           {/* Text content */}
           <div className="flex-1 flex flex-col items-center lg:items-start text-center lg:text-left order-2 lg:order-1 pb-10 lg:pb-0">
             <div className="inline-flex items-center gap-2 bg-sage/[0.08] border border-sage/10 rounded-full px-4 py-1.5 mb-6">
-              <Palette className="w-3.5 h-3.5 text-sage" strokeWidth={2} />
-              <span className="text-[10px] uppercase tracking-[0.2em] font-semibold text-sage">Psicóloga & Psicanalista • CRP 09/17366</span>
+              <span className="text-[10px] uppercase tracking-[0.2em] font-semibold text-sage">Psicóloga & Psicanalista • CRP 09/9480</span>
             </div>
 
             <h1 className="font-serif text-[2.8rem] md:text-6xl lg:text-[5.5rem] leading-[1.05] mb-6 text-graphite break-words">
-              Arte, escuta e{' '}
-              <span className="italic text-sage">transformação</span>
-              <br />
-              no seu tempo
+              Acolhimento,<br/> 
+              <span className="italic text-sage">Psicanálise</span> e<br/> 
+              Transformação
             </h1>
 
             <p className="text-base md:text-lg font-light text-graphite/70 max-w-lg leading-relaxed mb-8">
-              Psicoterapia com ênfase em Psicanálise e Ansiedade & Depressão. Um espaço seguro para criar novos sentidos e percorrer caminhos de autoconhecimento. Presencial em Goiânia e Online.
+              Uma abordagem focada em clínica psicanalítica e psicopatologia para te guiar rumo ao autoconhecimento e uma vida mais leve. Presencial em Goiânia e Online.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 w-full sm:w-auto">
@@ -209,18 +203,18 @@ function HeroSection({ onOpenModal }) {
             {/* Trust badges */}
             <div className="flex items-center gap-6 mt-10 pt-8 border-t border-graphite/10">
               <div className="text-center">
-                <p className="font-serif text-2xl md:text-3xl font-bold text-sage">TDAH</p>
-                <p className="text-[9px] uppercase tracking-widest text-graphite/50 font-medium">Adulto</p>
+                <p className="font-serif text-2xl md:text-3xl font-bold text-sage">Clínica</p>
+                <p className="text-[9px] uppercase tracking-widest text-graphite/50 font-medium">Psicanalítica</p>
               </div>
               <div className="h-8 w-[1px] bg-graphite/10" />
               <div className="text-center">
-                <p className="font-serif text-2xl md:text-3xl font-bold text-sage">Arte</p>
-                <p className="text-[9px] uppercase tracking-widest text-graphite/50 font-medium">Terapia</p>
+                <p className="font-serif text-2xl md:text-3xl font-bold text-sage">Saúde</p>
+                <p className="text-[9px] uppercase tracking-widest text-graphite/50 font-medium">Mental</p>
               </div>
               <div className="h-8 w-[1px] bg-graphite/10" />
               <div className="text-center">
-                <p className="font-serif text-2xl md:text-3xl font-bold text-sage">Grupos</p>
-                <p className="text-[9px] uppercase tracking-widest text-graphite/50 font-medium">Terapêuticos</p>
+                <p className="font-serif text-2xl md:text-3xl font-bold text-sage">Perícia</p>
+                <p className="text-[9px] uppercase tracking-widest text-graphite/50 font-medium">Psicológica</p>
               </div>
             </div>
           </div>
@@ -228,13 +222,12 @@ function HeroSection({ onOpenModal }) {
           {/* Hero Image */}
           <div className="flex-1 relative order-1 lg:order-2 w-full max-w-md lg:max-w-lg">
             <div className="relative">
-              {/* Decorative shape behind image */}
               <div className="absolute -inset-4 bg-gradient-to-br from-sage/10 to-terracotta/10 rounded-[40px] md:rounded-[60px] rotate-3" />
               <div className="absolute -inset-4 bg-gradient-to-tr from-beige-dark/5 to-transparent rounded-[40px] md:rounded-[60px] -rotate-2" />
 
               <img
-                src="/fotos/Gislainy1.png"
-                alt="Gislainy Pamplona - Psicóloga"
+                src="/fotos/Kariny1.png"
+                alt="Kariny Nogueira - Psicóloga"
                 className="relative w-full max-w-full aspect-[3/4] object-cover rounded-[30px] md:rounded-[50px] shadow-2xl shadow-graphite/10"
               />
 
@@ -242,11 +235,11 @@ function HeroSection({ onOpenModal }) {
               <div className="absolute -bottom-4 -left-4 md:-bottom-6 md:-left-8 bg-white/90 backdrop-blur-md rounded-2xl p-4 md:p-5 shadow-xl border border-white/50 animate-float">
                 <div className="flex items-center gap-3">
                   <div className="w-10 h-10 bg-sage/10 rounded-full flex items-center justify-center">
-                    <Brush className="w-5 h-5 text-sage" strokeWidth={1.5} />
+                    <Activity className="w-5 h-5 text-sage" strokeWidth={1.5} />
                   </div>
                   <div>
                     <p className="text-xs font-semibold text-graphite">Psicanálise</p>
-                    <p className="text-[10px] text-graphite/50">Criação & Cura</p>
+                    <p className="text-[10px] text-graphite/50">Cuidado & Escuta</p>
                   </div>
                 </div>
               </div>
@@ -264,7 +257,6 @@ function HeroSection({ onOpenModal }) {
         </div>
       </div>
 
-      {/* Organic wave transition */}
       <WaveBottom fill="#E8E1D5" />
     </section>
   );
@@ -287,14 +279,14 @@ function AboutSection() {
             <div className="relative max-w-md mx-auto lg:mx-0">
               <div className="absolute -inset-6 bg-sage/5 rounded-[50px] -rotate-3" />
               <img
-                src="/fotos/Gislainy2.png"
-                alt="Gislainy Pamplona"
+                src="/fotos/Kariny2.png"
+                alt="Kariny Nogueira"
                 className="relative w-full max-w-full aspect-[4/5] object-cover rounded-[40px] shadow-xl"
               />
               {/* Experience badge */}
               <div className="absolute -bottom-6 right-4 md:right-0 bg-sage text-beige-light rounded-2xl p-5 shadow-xl">
                 <p className="font-serif text-3xl font-bold">CRP</p>
-                <p className="text-[10px] uppercase tracking-widest opacity-80">09/17500</p>
+                <p className="text-[10px] uppercase tracking-widest opacity-80">09/9480</p>
               </div>
             </div>
           </div>
@@ -308,23 +300,23 @@ function AboutSection() {
 
             <h2 className="font-serif text-3xl md:text-5xl lg:text-[3.5rem] text-graphite mb-6 leading-[1.1] break-words">
               Olá, eu sou a{' '}
-              <span className="italic text-sage">Gislainy Pamplona</span>
+              <span className="italic text-sage">Kariny Nogueira</span>
             </h2>
 
             <p className="text-sm md:text-base font-light text-graphite/70 leading-relaxed mb-5">
-              Psicóloga Clínica (CRP 09/17366), Psicanalista e em formação em Traumas. Minha prática é um convite para olhar para si através da arte e da escuta cuidadosa.
+              Psicóloga e Psicanalista (CRP 09/9480). Minha prática clínica é focada em oferecer um espaço ético e acolhedor para que você possa falar sobre suas angústias e elaborar questões profundas.
             </p>
 
             <p className="text-sm md:text-base font-light text-graphite/70 leading-relaxed mb-8">
-              Mestre em Artes Visuais pela UFG, integro a sensibilidade artística ao processo terapêutico. Especialista em Ansiedade & Depressão, busco oferecer um suporte que respeite a singularidade de cada percurso, ajudando na organização interna e na expressão do ser.
+              Especialista em Clínica Psicanalítica e Psicopatologia, atuo também como Assistente Perita Psicóloga. Para além do consultório, sou empreendedora e entusiasta do Crossfit, compreendendo a importância do movimento e do equilíbrio entre mente e corpo.
             </p>
 
             <div className="grid grid-cols-2 gap-4 mb-8">
               {[
-                { icon: <Brush className="w-5 h-5 text-sage" strokeWidth={1.5} />, text: 'Psicanálise' },
-                { icon: <Activity className="w-5 h-5 text-sage" strokeWidth={1.5} />, text: 'Ansiedade & Depressão' },
+                { icon: <Activity className="w-5 h-5 text-sage" strokeWidth={1.5} />, text: 'Clínica Psicanalítica' },
+                { icon: <Brain className="w-5 h-5 text-sage" strokeWidth={1.5} />, text: 'Psicopatologia' },
                 { icon: <CalendarCheck className="w-5 h-5 text-sage" strokeWidth={1.5} />, text: 'Presencial & Online' },
-                { icon: <Users className="w-5 h-5 text-sage" strokeWidth={1.5} />, text: 'Dependência' },
+                { icon: <Users className="w-5 h-5 text-sage" strokeWidth={1.5} />, text: 'Assistência Pericial' },
               ].map((item, i) => (
                 <div key={i} className="flex items-center gap-3 bg-beige-light/80 rounded-xl px-4 py-3 border border-sage/5">
                   {item.icon}
@@ -334,7 +326,7 @@ function AboutSection() {
             </div>
 
             <a
-              href="https://wa.me/5562999005565?text=Ol%C3%A1%20Gislainy%2C%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento!"
+              href="https://wa.me/5562992043131?text=Ol%C3%A1%20Kariny%2C%20gostaria%20de%20saber%20mais%20sobre%20o%20atendimento!"
               target="_blank"
               rel="noreferrer"
               className="group inline-flex items-center gap-3 bg-graphite text-beige-light px-8 py-4 rounded-full font-semibold uppercase tracking-widest text-xs hover:bg-graphite/90 transition-all duration-300 shadow-lg shadow-graphite/20"
@@ -356,7 +348,7 @@ function AboutSection() {
    MARQUEE / INFINITE SCROLL TEXT
    ════════════════════════════════════════════ */
 function MarqueeSection() {
-  const items = ['Psicanálise', '•', 'Ansiedade & Depressão', '•', 'Traumas', '•', 'Dependência', '•', 'Expressão Criativa', '•', 'Acolhimento', '•'];
+  const items = ['Psicanálise', '•', 'Clínica Psicanalítica', '•', 'Psicopatologia', '•', 'Acolhimento', '•', 'Perícia Psicológica', '•'];
   return (
     <div className="bg-sage py-5 overflow-hidden relative">
       <div className="flex animate-ticker whitespace-nowrap">
@@ -377,38 +369,38 @@ function ServicesSection() {
   const services = [
     {
       icon: <Activity className="w-8 h-8" strokeWidth={1.2} />,
-      title: 'TDAH em Adultos',
-      desc: 'Suporte especializado para lidar com os desafios da organização, foco e regulação emocional na vida adulta, respeitando o seu funcionamento.',
+      title: 'Clínica Psicanalítica',
+      desc: 'Um espaço de fala livre, sem julgamentos, focado em compreender as raízes do sofrimento e permitir a reconstrução de sentidos.',
       accent: 'from-sage/10 to-beige/10',
     },
     {
-      icon: <Brush className="w-8 h-8" strokeWidth={1.2} />,
-      title: 'Psicanálise',
-      desc: 'O uso da expressão artística como ferramenta de cura e autoconhecimento, acessando conteúdos que muitas vezes as palavras não alcançam.',
+      icon: <Brain className="w-8 h-8" strokeWidth={1.2} />,
+      title: 'Psicopatologia',
+      desc: 'Avaliação, escuta e cuidado direcionados a estados de angústia intensa, ansiedade, depressão e outros sofrimentos psíquicos.',
       accent: 'from-terracotta/10 to-beige/20',
     },
     {
       icon: <Users className="w-8 h-8" strokeWidth={1.2} />,
-      title: 'Dependência',
-      desc: 'Espaços de troca e acolhimento coletivo, onde a experiência do outro ressoa e fortalece o percurso individual.',
+      title: 'Assistência Pericial',
+      desc: 'Atuação como assistente técnica perita em processos das varas cível e de família, oferecendo amparo técnico e psicológico.',
       accent: 'from-beige/15 to-sage/5',
     },
     {
       icon: <Heart className="w-8 h-8" strokeWidth={1.2} />,
-      title: 'Traumas',
-      desc: 'Abordagem corporal que busca integrar corpo, mente e espírito, liberando bloqueios e reconectando você com sua essência vital.',
+      title: 'Acolhimento Integral',
+      desc: 'Um olhar que entende que corpo e mente estão interligados, valorizando o movimento e o equilíbrio na sua vida.',
       accent: 'from-terracotta/8 to-beige-dark/8',
     },
     {
       icon: <Smile className="w-8 h-8" strokeWidth={1.2} />,
       title: 'Autoconhecimento',
-      desc: 'Uma investigação profunda sobre sua história e desejos, possibilitando uma vida com mais autenticidade, leveza e sentido.',
+      desc: 'Investigação profunda sobre a própria história, permitindo que você assuma um novo posicionamento diante de seus desejos.',
       accent: 'from-beige/20 to-beige-light/50',
     },
     {
       icon: <CalendarCheck className="w-8 h-8" strokeWidth={1.2} />,
-      title: 'Atendimento Online e Presencial',
-      desc: 'Sessões conduzidas com ética e qualidade, seja no consultório no Setor Serrinha ou no conforto da sua casa.',
+      title: 'Atendimento Híbrido',
+      desc: 'Sessões online para todo o Brasil e presenciais no Centro Empresarial Sebba, em Goiânia, garantindo flexibilidade e conforto.',
       accent: 'from-sage/10 to-beige/5',
     },
   ];
@@ -428,7 +420,7 @@ function ServicesSection() {
             Cuidado focado <span className="italic text-sage">em você</span>
           </h2>
           <p className="text-sm md:text-base font-light text-graphite/60 max-w-xl mx-auto leading-relaxed">
-            A integração entre psicologia, arte e corpo para um desenvolvimento pleno e autêntico.
+            Abordagens especializadas para promover o seu bem-estar psíquico e autoconhecimento.
           </p>
         </div>
 
@@ -467,22 +459,22 @@ function MethodSection() {
     {
       step: '01',
       title: 'Acolhimento',
-      desc: 'O primeiro contato para entendermos suas demandas e como as ferramentas da arteterapia e psicologia podem te auxiliar.',
+      desc: 'Um primeiro contato para ouvir suas demandas, compreender o momento que você atravessa e explicar o método psicanalítico.',
     },
     {
       step: '02',
-      title: 'Expressão Criativa',
-      desc: 'Utilizamos diferentes materiais e técnicas para acessar sentimentos e pensamentos, facilitando a elaboração interna.',
+      title: 'Escuta Ativa',
+      desc: 'Um espaço de fala livre onde, através da associação, identificamos padrões inconscientes e conflitos internos.',
     },
     {
       step: '03',
-      title: 'Percepção Corporal',
-      desc: 'Integramos a percepção do corpo e das emoções, buscando liberar tensões e encontrar maior equilíbrio vital.',
+      title: 'Elaboração',
+      desc: 'Processo profundo de dar sentido às vivências e sintomas, construindo novas formas de lidar com a própria história.',
     },
     {
       step: '04',
       title: 'Transformação',
-      desc: 'Através da consciência e da criação, construímos novos caminhos para uma vida mais organizada e autêntica.',
+      desc: 'Como resultado do percurso, a apropriação de si mesmo, alcançando maior clareza, autenticidade e qualidade de vida.',
     },
   ];
 
@@ -498,10 +490,10 @@ function MethodSection() {
             <div className="w-8 h-[1.5px] bg-sage" />
           </div>
           <h2 className="font-serif text-3xl md:text-5xl lg:text-[3.5rem] text-beige-light mb-4 leading-tight">
-            Como funciona o <span className="italic text-sage">atendimento</span>
+            Como funciona a <span className="italic text-sage">análise</span>
           </h2>
           <p className="text-sm md:text-base font-light text-beige-light/60 max-w-xl mx-auto leading-relaxed">
-            Uma abordagem sensível que une a palavra, a arte e o corpo em prol do seu bem-estar.
+            Uma travessia guiada pela escuta ética e cuidadosa, rumo ao cerne das suas questões.
           </p>
         </div>
 
@@ -541,19 +533,19 @@ function MethodSection() {
 function TestimonialsSection() {
   const testimonials = [
     {
-      name: 'M. C.',
-      text: 'A Gislainy me ajudou a entender meu diagnóstico de TDAH na vida adulta de uma forma que eu nunca imaginei. Hoje me sinto muito mais organizada e em paz com meu funcionamento.',
+      name: 'M. S.',
+      text: 'O acompanhamento com a Kariny foi fundamental para eu entender minha ansiedade. A escuta atenta me ajudou a ver questões que eu nem imaginava que me afetavam tanto.',
       role: 'Paciente',
     },
     {
-      name: 'J. L.',
-      text: 'A arteterapia abriu portas que eu nem sabia que existiam. Expressar o que eu sentia através das cores foi fundamental para meu processo de cura e autoconhecimento.',
+      name: 'L. C.',
+      text: 'Iniciar a análise não é fácil, mas o profissionalismo e a condução ética da Kariny me deram muita segurança para explorar minha própria história. Sou muito grata.',
       role: 'Paciente',
     },
     {
-      name: 'S. R.',
-      text: 'O grupo terapêutico coordenado pela Gislainy é um refúgio. Ouvir outras experiências e me expressar criativamente tem sido transformador para minha saúde mental.',
-      role: 'Paciente',
+      name: 'A. R.',
+      text: 'Como perita, o trabalho da Kariny é impecável. O laudo psicológico elaborado trouxe clareza para a vara de família, sempre com um olhar técnico e empático.',
+      role: 'Advogada',
     },
   ];
 
@@ -623,7 +615,6 @@ function CtaSection() {
 
           <div className="relative">
             <div className="inline-flex items-center gap-2 bg-graphite/5 border border-graphite/10 rounded-full px-4 py-1.5 mb-6">
-              <Leaf className="w-3.5 h-3.5 text-graphite" strokeWidth={2} />
               <span className="text-[10px] uppercase tracking-[0.2em] font-semibold text-graphite/80">Pronta(o) para começar?</span>
             </div>
 
@@ -633,12 +624,12 @@ function CtaSection() {
             </h2>
 
             <p className="text-sm md:text-base font-light text-beige-light/70 max-w-lg mx-auto leading-relaxed mb-10">
-              Agende sua consulta e inicie um percurso de autoconhecimento através da arte e da escuta. Atendimento presencial e online.
+              Agende sua sessão para iniciarmos um processo psicanalítico. Atendimento presencial no Setor Nova Suiça (Goiânia) ou Online.
             </p>
 
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <a
-                href="https://wa.me/5562999005565?text=Ol%C3%A1%20Gislainy%2C%20gostaria%20de%20agendar%20uma%20consulta!"
+                href="https://wa.me/5562992043131?text=Ol%C3%A1%20Kariny%2C%20gostaria%20de%20agendar%20uma%20consulta!"
                 target="_blank"
                 rel="noreferrer"
                 className="group inline-flex items-center justify-center gap-3 bg-beige-light text-graphite px-10 py-4 rounded-full font-bold uppercase tracking-widest text-xs hover:bg-beige-light/90 transition-all duration-300 shadow-lg hover:shadow-xl"
@@ -688,11 +679,11 @@ function ContactSection() {
                 <MapPin className="w-6 h-6 text-sage" strokeWidth={1.5} />
               </div>
               <div>
-                <h3 className="font-serif text-lg font-semibold text-graphite mb-1">Espaço Absolut</h3>
+                <h3 className="font-serif text-lg font-semibold text-graphite mb-1">Consultório</h3>
                 <p className="text-sm font-light text-graphite/60 leading-relaxed">
-                  Rua T-38, nº 1710<br />
-                  Setor Serrinha<br />
-                  Goiânia - GO, 74170-110
+                  Centro Empresarial Sebba<br />
+                  Av. C-255, 271 - Sala 1005 - Nova Suiça<br />
+                  Goiânia - GO, 74280-010
                 </p>
               </div>
             </div>
@@ -704,9 +695,8 @@ function ContactSection() {
               <div>
                 <h3 className="font-serif text-lg font-semibold text-graphite mb-1">Atendimento Online</h3>
                 <p className="text-sm font-light text-graphite/60 leading-relaxed">
-                  Sessões via Google Meet ou WhatsApp<br />
-                  Conforto e segurança para pacientes<br />
-                  em todo o Brasil e exterior.
+                  Sessões online com sigilo e segurança<br />
+                  para pacientes em todo o Brasil e exterior.
                 </p>
               </div>
             </div>
@@ -717,8 +707,8 @@ function ContactSection() {
               </div>
               <div>
                 <h3 className="font-serif text-lg font-semibold text-graphite mb-1">WhatsApp</h3>
-                <a href="https://wa.me/5562999005565" target="_blank" rel="noreferrer" className="text-sm font-light text-sage hover:text-sage-dark transition-colors">
-                  (62) 99900-5565
+                <a href="https://wa.me/5562992043131" target="_blank" rel="noreferrer" className="text-sm font-light text-sage hover:text-sage-dark transition-colors">
+                  (62) 99204-3131
                 </a>
                 <p className="text-xs text-graphite/40 mt-1">Clique para agendar sua consulta</p>
               </div>
@@ -730,26 +720,25 @@ function ContactSection() {
               </div>
               <div>
                 <h3 className="font-serif text-lg font-semibold text-graphite mb-1">Instagram</h3>
-                <a href="https://www.instagram.com/psigispamplona/" target="_blank" rel="noreferrer" className="text-sm font-light text-sage hover:text-sage-dark transition-colors">
-                  @psigispamplona
+                <a href="https://www.instagram.com/karinysnogueira/" target="_blank" rel="noreferrer" className="text-sm font-light text-sage hover:text-sage-dark transition-colors">
+                  @karinysnogueira
                 </a>
-                <p className="text-xs text-graphite/40 mt-1">Siga para mais conteúdos e reflexões</p>
+                <p className="text-xs text-graphite/40 mt-1">Siga para mais conteúdos sobre saúde mental</p>
               </div>
             </div>
           </div>
 
           {/* Map Image / Component */}
-          {/* Substituting iframe for the more central/relevant location or a static elegant map placeholder */}
           <div className="rounded-3xl overflow-hidden shadow-xl h-[350px] md:h-full border border-graphite/5 min-h-[450px]">
             <iframe
-              src="https://www.google.com/maps/embed?pb=!1m14!1m8!1m3!1d15286.088667523912!2d-49.2736181!3d-16.7007624!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x935ef1586fb8eb57%3A0x7d6a5c1a8e268994!2sEspa%C3%A7o%20Absolut!5e0!3m2!1spt-BR!2sbr!4v1714227300000!5m2!1spt-BR!2sbr"
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3821.5791225028445!2d-49.2783687!3d-16.7029532!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x935ef1604a4dfdb1%3A0x67dbdb5db45ed0e2!2sCentro%20Empresarial%20Sebba!5e0!3m2!1spt-BR!2sbr!4v1714227300000!5m2!1spt-BR!2sbr"
               width="100%"
               height="100%"
               style={{ border: 0 }}
               allowFullScreen=""
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="Localização Espaço Absolut"
+              title="Localização Centro Empresarial Sebba"
             />
           </div>
 
@@ -771,16 +760,15 @@ function Footer() {
           {/* Logo & description */}
           <div className="max-w-sm">
             <div className="flex items-center gap-2 mb-4">
-              <Palette className="w-5 h-5 text-sage" strokeWidth={1.5} />
-              <span className="font-serif text-2xl font-semibold">Gislainy Pamplona</span>
+              <span className="font-serif text-2xl font-semibold">Kariny Nogueira</span>
             </div>
             <p className="text-sm font-light text-beige-light/50 leading-relaxed mb-6">
-              Psicóloga e Psicanalista — CRP 09/17366<br />
-              Atendimento presencial na Espaço Absolut (Setor Serrinha) e online. Foco em Ansiedade & Depressão, Psicanálise e Dependência.
+              Psicóloga e Psicanalista — CRP 09/9480<br />
+              Atendimento presencial no Centro Empresarial Sebba (Nova Suiça, Goiânia) e online.
             </p>
             <div className="flex gap-3">
               <a
-                href="https://www.instagram.com/psigispamplona/"
+                href="https://www.instagram.com/karinysnogueira/"
                 target="_blank"
                 rel="noreferrer"
                 className="w-10 h-10 bg-beige-light/10 rounded-full flex items-center justify-center hover:bg-beige-light/20 transition-colors"
@@ -788,7 +776,7 @@ function Footer() {
                 <Instagram className="w-4 h-4 text-beige-light" strokeWidth={1.5} />
               </a>
               <a
-                href="https://wa.me/5562999005565"
+                href="https://wa.me/5562992043131"
                 target="_blank"
                 rel="noreferrer"
                 className="w-10 h-10 bg-beige-light/10 rounded-full flex items-center justify-center hover:bg-beige-light/20 transition-colors"
@@ -800,37 +788,28 @@ function Footer() {
 
           {/* Quick links */}
           <div className="flex flex-col gap-3">
-            <h4 className="text-[10px] uppercase tracking-[0.2em] font-bold text-sage mb-2">Navegação</h4>
-            {['Início', 'Sobre', 'Serviços', 'O Percurso', 'Contato'].map((item) => (
-              <a
-                key={item}
-                href={`#${item.toLowerCase().replace('í', 'i').replace('é', 'e').replace(' ', '-')}`}
-                className="text-sm text-beige-light/50 hover:text-beige-light transition-colors font-light"
-              >
-                {item}
-              </a>
-            ))}
+            <h4 className="font-serif text-lg font-semibold mb-2">Navegação</h4>
+            <a href="#home" className="text-sm text-beige-light/60 hover:text-sage transition-colors">Início</a>
+            <a href="#sobre" className="text-sm text-beige-light/60 hover:text-sage transition-colors">Sobre Mim</a>
+            <a href="#servicos" className="text-sm text-beige-light/60 hover:text-sage transition-colors">Especialidades</a>
+            <a href="#metodo" className="text-sm text-beige-light/60 hover:text-sage transition-colors">O Percurso</a>
           </div>
 
-          {/* Contact info */}
+          {/* Contact */}
           <div className="flex flex-col gap-3">
-            <h4 className="text-[10px] uppercase tracking-[0.2em] font-bold text-sage mb-2">Contato</h4>
-            <a href="https://wa.me/5562999005565" target="_blank" rel="noreferrer" className="text-sm text-beige-light/50 hover:text-beige-light transition-colors font-light flex items-center gap-2">
-              <Phone className="w-3.5 h-3.5" /> (62) 99900-5565
-            </a>
-            <a href="https://www.instagram.com/psigispamplona/" target="_blank" rel="noreferrer" className="text-sm text-beige-light/50 hover:text-beige-light transition-colors font-light flex items-center gap-2">
-              <Instagram className="w-3.5 h-3.5" /> @psigispamplona
-            </a>
-            <p className="text-sm text-beige-light/50 font-light flex items-center gap-2">
-              <MapPin className="w-3.5 h-3.5" /> Setor Serrinha, Goiânia
-            </p>
+            <h4 className="font-serif text-lg font-semibold mb-2">Contato</h4>
+            <p className="text-sm text-beige-light/60">(62) 99204-3131</p>
+            <p className="text-sm text-beige-light/60">karinysnogueira@gmail.com</p>
           </div>
         </div>
 
-        {/* Bottom bar */}
-        <div className="mt-12 pt-8 border-t border-beige-light/10 flex flex-col md:flex-row justify-between items-center gap-4 text-[10px] uppercase tracking-widest text-beige-light/30">
-          <p>© 2026 Gislainy Pamplona — Psicóloga e Psicanalista. Todos os direitos reservados.</p>
-          <p>CRP 09/17366</p>
+        <div className="border-t border-beige-light/10 mt-16 pt-8 flex flex-col md:flex-row items-center justify-between gap-4">
+          <p className="text-xs text-beige-light/40">
+            © {new Date().getFullYear()} Kariny Nogueira. Todos os direitos reservados.
+          </p>
+          <div className="flex items-center gap-1 text-xs text-beige-light/40">
+            Desenvolvido com <Heart className="w-3 h-3 text-sage fill-sage" />
+          </div>
         </div>
       </div>
     </footer>
@@ -838,96 +817,73 @@ function Footer() {
 }
 
 /* ════════════════════════════════════════════
-   FLOATING WHATSAPP BUTTON
-   ════════════════════════════════════════════ */
-function WhatsAppFloat() {
-  return (
-    <a
-      href="https://wa.me/5562999005565?text=Ol%C3%A1%20Gislainy%2C%20gostaria%20de%20agendar%20uma%20consulta!"
-      target="_blank"
-      rel="noreferrer"
-      className="fixed bottom-6 right-6 z-50 w-14 h-14 bg-[#25D366] rounded-full flex items-center justify-center shadow-lg shadow-[#25D366]/30 hover:scale-110 transition-transform duration-300 group"
-      aria-label="WhatsApp"
-    >
-      <svg className="w-7 h-7 text-white" fill="currentColor" viewBox="0 0 24 24">
-        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/>
-      </svg>
-      {/* Pulse effect */}
-      <span className="absolute w-full h-full rounded-full bg-[#25D366] animate-ping opacity-20" />
-    </a>
-  );
-}
-
-/* ════════════════════════════════════════════
    MAIN APP
    ════════════════════════════════════════════ */
-function PreBookingModal({ isOpen, onClose }) {
-  if (!isOpen) return null;
-  
-  return (
-    <div className="fixed inset-0 z-[100] flex items-center justify-center p-6 bg-graphite/40 backdrop-blur-sm">
-      <div className="bg-beige-light rounded-3xl p-8 max-w-md w-full shadow-2xl border border-sage/10 relative">
-        <button 
-          onClick={onClose}
-          className="absolute top-4 right-4 w-8 h-8 flex items-center justify-center rounded-full bg-graphite/5 text-graphite/50 hover:bg-graphite/10 hover:text-graphite transition-colors"
-        >
-          ✕
-        </button>
-        
-        <div className="w-12 h-12 bg-sage/10 rounded-full flex items-center justify-center mb-6">
-          <CalendarCheck className="w-6 h-6 text-sage" />
-        </div>
-        
-        <h3 className="font-serif text-2xl text-graphite mb-3">Pré-Agendamento</h3>
-        
-        <div className="space-y-4 text-sm font-light text-graphite/70 mb-8">
-          <p>Você será redirecionado para a nossa agenda para escolher um horário disponível.</p>
-          <div className="bg-sage/5 p-4 rounded-xl border border-sage/10">
-            <p className="font-medium text-graphite mb-1">Atenção Importante:</p>
-            <p>Esta etapa é um <strong>pré-agendamento</strong>. É fundamental que você preencha seu <strong>número de WhatsApp corretamente</strong>, pois a psicóloga entrará em contato por ele para confirmar a sua consulta.</p>
-          </div>
-        </div>
-        
-        <div className="flex flex-col gap-3">
-          <a 
-            href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0Lg5ObHe6jZ2KBmLsKgj7gjjLhGW96RRIlItSNJBzEFm1GB0aNA1qTHC5pzYJV9lDja48pO-ZM?gv=true"
-            target="_blank"
-            rel="noreferrer"
-            onClick={onClose}
-            className="bg-graphite text-beige-light w-full py-3.5 rounded-full text-xs uppercase tracking-widest font-semibold text-center hover:bg-graphite/90 transition-all shadow-lg"
-          >
-            Entendi, ir para a agenda
-          </a>
-          <button 
-            onClick={onClose}
-            className="text-xs uppercase tracking-widest font-semibold text-graphite/60 hover:text-graphite transition-colors py-2"
-          >
-            Cancelar
-          </button>
-        </div>
-      </div>
-    </div>
-  );
-}
-
-export default function App() {
+function App() {
   useReveal();
-  const [isModalOpen, setIsModalOpen] = React.useState(false);
+  const [modalOpen, setModalOpen] = React.useState(false);
 
   return (
-    <div className="bg-beige-light min-h-screen text-graphite font-sans font-light selection:bg-sage selection:text-beige-light">
-      <Navbar onOpenModal={() => setIsModalOpen(true)} />
-      <HeroSection onOpenModal={() => setIsModalOpen(true)} />
-      <MarqueeSection />
+    <div className="font-sans text-graphite min-h-screen bg-beige selection:bg-sage selection:text-white">
+      <Navbar onOpenModal={() => setModalOpen(true)} />
+      <HeroSection onOpenModal={() => setModalOpen(true)} />
       <AboutSection />
+      <MarqueeSection />
       <ServicesSection />
       <MethodSection />
       <TestimonialsSection />
       <CtaSection />
       <ContactSection />
       <Footer />
-      <WhatsAppFloat />
-      <PreBookingModal isOpen={isModalOpen} onClose={() => setIsModalOpen(false)} />
+
+      {/* Pre-scheduling Modal */}
+      {modalOpen && (
+        <div className="fixed inset-0 z-[100] flex items-center justify-center p-4">
+          <div className="absolute inset-0 bg-graphite/60 backdrop-blur-sm" onClick={() => setModalOpen(false)} />
+          <div className="relative bg-beige-light w-full max-w-md rounded-3xl p-8 shadow-2xl animate-fade-up">
+            <button 
+              onClick={() => setModalOpen(false)}
+              className="absolute top-4 right-4 w-8 h-8 flex items-center justify-center rounded-full bg-graphite/5 hover:bg-graphite/10 text-graphite/60 transition-colors"
+            >
+              ✕
+            </button>
+            
+            <div className="w-12 h-12 bg-sage/10 rounded-full flex items-center justify-center mb-6">
+              <CalendarCheck className="w-6 h-6 text-sage" />
+            </div>
+            
+            <h3 className="font-serif text-2xl font-semibold text-graphite mb-4">Pré-Agendamento</h3>
+            
+            <div className="space-y-4 text-sm font-light text-graphite/70 mb-8">
+              <p>Você será redirecionado para a nossa agenda para escolher um horário disponível.</p>
+              <div className="bg-sage/5 p-4 rounded-xl border border-sage/10">
+                <p className="font-medium text-graphite mb-1">Atenção Importante:</p>
+                <p>Esta etapa é um <strong>pré-agendamento</strong>. É fundamental que você preencha seu <strong>número de WhatsApp corretamente</strong>, pois entrarei em contato por ele para confirmar a sua consulta.</p>
+              </div>
+            </div>
+            
+            <div className="flex flex-col gap-3">
+              <a 
+                href="https://calendar.google.com/calendar/appointments/schedules/AcZssZ0Lg5ObHe6jZ2KBmLsKgj7gjjLhGW96RRIlItSNJBzEFm1GB0aNA1qTHC5pzYJV9lDja48pO-ZM?gv=true"
+                target="_blank"
+                rel="noreferrer"
+                onClick={() => setModalOpen(false)}
+                className="bg-graphite text-beige-light w-full py-4 rounded-xl text-sm uppercase tracking-widest font-semibold flex items-center justify-center gap-2 hover:bg-graphite/90 transition-colors shadow-lg"
+              >
+                Entendi, ir para a agenda <ArrowRight className="w-4 h-4" />
+              </a>
+              <button 
+                onClick={() => setModalOpen(false)}
+                className="text-xs uppercase tracking-widest font-semibold text-graphite/60 hover:text-graphite transition-colors py-2"
+              >
+                Cancelar
+              </button>
+            </div>
+          </div>
+        </div>
+      )}
     </div>
   );
 }
+
+export default App;
